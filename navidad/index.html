@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#521d30">
+    <title>Una Navidad para Michel ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="snow-container"></div>
+    <div id="hearts-container"></div>
+    <div id="stars-container"></div>
+
+    <!-- REPRODUCTOR MUSICAL -->
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- PORTADA -->
+    <header class="hero" id="inicio">
+        <div class="hero-content">
+            <p class="subtitle">✦ UNA NAVIDAD ESPECIAL ✦</p>
+
+            <h1>Para Michel <span>❤️</span></h1>
+
+            <p class="hero-message">
+                Hay regalos que no se envuelven,
+                sentimientos que no caben en una caja
+                y palabras que merecen ser leídas...
+            </p>
+
+            <div class="christmas-decoration">🎄</div>
+
+            <h2>25 · 12 · 2026</h2>
+
+            <p class="small-message">
+                Una pequeña sorpresa te espera...
+            </p>
+
+            <div class="countdown-container">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>DÍAS</small>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>HORAS</small>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>MINUTOS</small>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>SEGUNDOS</small>
+                </div>
+            </div>
+
+            <p id="countdownMessage">
+                Todavía estamos esperando Navidad... ❤️
+            </p>
+
+            <button class="main-button" id="enterButton">
+                🎵
+            </button>
+        </div>
+    </header>
+    <!-- MENSAJES DIARIOS PARA MICHEL -->
+<section class="daily-section" id="dailySection">
+    <div class="daily-card">
+
+        <span class="daily-decoration">💌 ✨ ❤️</span>
+
+        <p class="daily-subtitle">Una pequeña sorpresa cada día</p>
+
+        <h2>Un mensajito para ti mi princesa</h2>
+
+        <div class="daily-date" id="dailyDate">
+            Día especial
+        </div>
+
+        <div class="daily-envelope">
+            <span>💌</span>
+        </div>
+
+        <p class="daily-message" id="dailyMessage">
+            Preparando tu mensaje...
+        </p>
+
+        <div class="daily-footer">
+            Con mucho cariño, para ti ❤️ (vuelve cada dia para descubrir un nuevo mensaje)
+        </div>
+
+        <div class="daily-counter" id="dailyCounter"></div>
+
+    </div>
+</section>
+<div id="contenidoRegalo">
+    <!-- REPRODUCTOR -->
+    <div class="music-player">
+        <div class="music-icon">🎵</div>
+
+        <div class="music-info">
+            <strong id="songName"> Last Christmas</strong>
+            <small id="artistName">WHAM!</small>
+        </div>
+
+        <button id="musicButton" aria-label="Reproducir o pausar">▶</button>
+    </div>
+
+    <!-- SOBRE -->
+    <section class="section envelope-section" id="sobre">
+        <p class="section-subtitle">UN PEQUEÑO REGALO</p>
+        <h2>Algo espera por ti...</h2>
+
+        <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+            <div class="letter-inside">💌</div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-seal">❤️</div>
+        </div>
+
+        <p id="envelopeMessage">
+            Esta carta todavía está esperando su momento.
+        </p>
+
+        <button class="main-button" id="openLetterButton" disabled>
+            🔒 Carta bloqueada
+        </button>
+    </section>
+
+    <!-- CARTA -->
+    <section class="section letter-section hidden" id="carta">
+        <p class="section-subtitle">ESCRITO DESDE EL CORAZÓN</p>
+        <h2>Una carta para ti, Michel ❤️</h2>
+
+        <article class="letter-paper">
+            <div class="letter-decoration">❄️ 🌹 ❄️</div>
+
+            <h3>Querida Michel:</h3>
+
+            <div id="letterText">
+                <p>
+                    Feliz Navidad!!! ❤️
+                </p>
+
+                <p>
+                    Bueno hoy quiero regalarte algo diferente.
+                    No es algo que puedas guardar en una caja
+                    ni algo que puedas tocar con tus manos,
+                    pero sí algo que nace de mi corazón.
+                </p>
+
+                <p>
+                    Quiero que sepas lo especial que eres
+                    y lo agradecido que estoy por tenerte
+                    en mi vida. Es enserio, no tengo palabras para
+                    describir lo mucho que significas para mi.
+                </p>
+
+                <p>
+                    Deseo que esta Navidad esté llena de
+                    alegría, tranquilidad, amor y momentos
+                    hermosos para ti. No estare ahi, pero quiero que 
+                    sepas que siempre te llevo en mis pensamientos y en mi corazon.
+                </p>
+
+                <p>
+                    Espero que nunca olvides lo mucho
+                    que significas para mí. Yo siempre estare ahi
+                    por ti, apoyandote y cuidandote. 
+                    Eres una persona maravillosa, no te sientas sola, si?
+                </p>
+
+                <p>
+                    Con todo mi cariño, nunca dejare de pensar
+                    en ti y en lo mucho que te amo mi princesa.
+                    esta carta lo escribo con todo mi corazon.
+                </p>
+
+                <p class="signature">
+                    att Erlan... ❤️
+                </p>
+            </div>
+
+            <div class="letter-decoration">🎄 ✨ 🎄</div>
+        </article>
+    </section>
+
+    <!-- ÁRBOL NAVIDEÑO -->
+    <section class="section tree-section">
+        <p class="section-subtitle">UN POQUITO DE MAGIA</p>
+        <h2>Enciende la Navidad ✨</h2>
+
+        <div class="christmas-tree" id="christmasTree">
+            <div class="tree-star">⭐</div>
+            <div class="tree-part tree-one">🎄</div>
+            <div class="tree-lights">✨ 🔴 ✨ 🟡</div>
+            <div class="tree-trunk">🪵</div>
+        </div>
+
+        <button class="main-button" id="lightsButton">
+            ✨ Encender las luces
+        </button>
+    </section>
+
+    <!-- BOLA DE NIEVE -->
+    <div class="snow-globe-section">
+    <h2>Un pequeño mundo para ti ❤️</h2>
+
+    <p class="globe-instruction">
+        Toca la esfera y descubre su magia...(puedes tocar las veces que quieras amor)
+    </p>
+
+    <div class="snow-globe" id="snowGlobe">
+        <div class="globe-content">
+            <span class="globe-house">🏠</span>
+            <span class="globe-tree">🎄</span>
+            <span class="globe-heart">❤️</span>
+        </div>
+
+        <div class="globe-snow" id="globeSnow"></div>
+    </div>
+
+    <p class="globe-message" id="globeMessage">
+        Hay pequeños mundos que guardan grandes sentimientos...
+    </p>
+</div>
+
+    <!-- ABRAZO -->
+    <section class="section hug-section">
+        <p class="section-subtitle">AUNQUE SEA A LA DISTANCIA</p>
+        <h2>Un abrazo para ti ❤️</h2>
+
+        <div class="hug-emoji" id="hugEmoji">🧸💕</div>
+
+        <p id="hugMessage">
+            Hay abrazos que incluso a la distancia se sienten.
+        </p>
+
+        <button class="main-button" id="hugButton">
+            Recibir un abrazo 🤗
+        </button>
+    </section>
+
+    <!-- REGALO FINAL -->
+    <section class="section gift-section">
+        <p class="section-subtitle">UNA ÚLTIMA SORPRESA</p>
+        <h2>Michel, tengo algo más para ti...</h2>
+
+        <div class="gift-box" id="giftBox">
+            <div class="gift-emoji">🎁</div>
+        </div>
+
+        <button class="main-button" id="giftButton">
+            Abrir mi regalo ❤️
+        </button>
+
+        <div id="giftMessage" class="gift-message hidden">
+            <h2>¡¡¡Sorpresa!!! ❤️</h2>
+
+            <img
+                src="assets/images/recuerdo.jpg"
+                alt="Un recuerdo especial"
+                class="gift-photo"
+                onerror="this.style.display='none'"
+            >
+
+            <p>
+                Mi regalo más bonito es el poder compartir
+                momentos especiales contigo. El hecho de conocerte 
+                me hace muy feliz mi amor, y quiero que sepas que siempre estaré aquí para ti.
+            </p>
+
+            <p>
+                Que nunca te falten razones para sonreír.
+                ¡Feliz Navidad! 🎄
+            </p>
+
+            <p class="signature">Con amor, Erlan ❤️</p>
+        </div>
+    </section>
+</div>
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>Hecho con mucho cariño para Michel ❤️</p>
+        <p>Navidad 2026 🎄</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
